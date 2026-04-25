@@ -1,0 +1,253 @@
+
+[globalSetup] Creating auth storage states...
+[globalSetup] Done.
+
+
+Running 7 tests using 1 worker
+
+  тЬШ  1 [sequential] тА║ test\Company_tests\workWithCompany.test.ts:27:7 тА║ Company tests @Sca85247d тА║ Create Team company and verify number of invites @T4b889327 @regression (17.9s)
+  тЬШ  2 [sequential] тА║ test\Company_tests\workWithCompany.test.ts:48:7 тА║ Company tests @Sca85247d тА║ Change company type @T92e9baee (13.8s)
+  тЬШ  3 [sequential] тА║ test\Company_tests\workWithCompany.test.ts:54:7 тА║ Company tests @Sca85247d тА║ Change email registered for company @Tc16024bb @regression (14.9s)
+  тЬШ  4 [sequential] тА║ test\Company_tests\workWithCompany.test.ts:60:7 тА║ Company tests @Sca85247d тА║ create new company, create project and invite user, and assigned task to them @regression (15.1s)
+  тЬШ  5 [sequential] тА║ test\Company_tests\workWithCompany.test.ts:115:7 тА║ Company tests @Sca85247d тА║ Search the company @Tabd69413 @regression (16.4s)
+  тЬШ  6 [sequential] тА║ test\Company_tests\workWithCompany.test.ts:127:7 тА║ Company tests @Sca85247d тА║ SA Cancel Multi-Select Deletion and Clear Checkboxes @T1fe7d83b @regression (3.3s)
+  тЬШ  7 [sequential] тА║ test\Company_tests\workWithCompany.test.ts:138:7 тА║ Company tests @Sca85247d тА║ Select a few companies from list and delete them @T6f134c79 @regression (3.9s)
+
+
+  1) [sequential] тА║ test\Company_tests\workWithCompany.test.ts:27:7 тА║ Company tests @Sca85247d тА║ Create Team company and verify number of invites @T4b889327 @regression 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: locator('.notification.success, app-notification .success').first()
+    Expected: visible
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 10000ms[22m
+    [2m  - waiting for locator('.notification.success, app-notification .success').first()[22m
+
+
+       at pages\base.page.ts:90
+
+      88 |    */
+      89 |   async waitForSuccess(): Promise<void> {
+    > 90 |     await expect(this.successNotification.first()).toBeVisible();
+         |                                                    ^
+      91 |     await this.successNotification.first().waitFor({ state: 'hidden' });
+      92 |   }
+      93 |
+        at CreateCompanyPage.waitForSuccess (C:\git\playwright-colorjob\pages\base.page.ts:90:52)
+        at CreateCompanyPage.checkCreationOfNewCompany (C:\git\playwright-colorjob\pages\company\create-company.page.ts:160:16)
+        at C:\git\playwright-colorjob\test\Company_tests\workWithCompany.test.ts:42:25
+
+    attachment #1: screenshot (image/png) тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+    test-results\Company_tests-workWithComp-ea192-nvites-T4b889327-regression-sequential\test-failed-1.png
+    тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+
+    attachment #2: video (video/webm) тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+    test-results\Company_tests-workWithComp-ea192-nvites-T4b889327-regression-sequential\video.webm
+    тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+
+    Error Context: test-results\Company_tests-workWithComp-ea192-nvites-T4b889327-regression-sequential\error-context.md
+
+  2) [sequential] тА║ test\Company_tests\workWithCompany.test.ts:48:7 тА║ Company tests @Sca85247d тА║ Change company type @T92e9baee 
+
+    TimeoutError: locator.click: Timeout 10000ms exceeded.
+    Call log:
+    [2m  - waiting for locator('td[data-testid="data-name"]').and(locator('[title="VoR2Tk"]')).or(locator('td[data-testid="data-name"]').filter({ hasText: /^\s*VoR2Tk\s*$/ })).first()[22m
+
+
+       at pages\base.page.ts:398
+
+      396 |     const byOwnTitle = locator.and(this.page.locator(`[title="${text}"]`));
+      397 |     const byText     = locator.filter({ hasText: new RegExp(`^\\s*${text}\\s*$`) });
+    > 398 |     await byOwnTitle.or(byText).first().click();
+          |                                         ^
+      399 |   }
+      400 |
+      401 |   /**
+        at CreateCompanyPage.findAndClickInList (C:\git\playwright-colorjob\pages\base.page.ts:398:41)
+        at CreateCompanyPage.findCompany (C:\git\playwright-colorjob\pages\company\create-company.page.ts:252:16)
+        at C:\git\playwright-colorjob\test\Company_tests\workWithCompany.test.ts:50:5
+
+    attachment #1: screenshot (image/png) тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+    test-results\Company_tests-workWithComp-61e46-ange-company-type-T92e9baee-sequential\test-failed-1.png
+    тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+
+    attachment #2: video (video/webm) тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+    test-results\Company_tests-workWithComp-61e46-ange-company-type-T92e9baee-sequential\video.webm
+    тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+
+    Error Context: test-results\Company_tests-workWithComp-61e46-ange-company-type-T92e9baee-sequential\error-context.md
+
+  3) [sequential] тА║ test\Company_tests\workWithCompany.test.ts:54:7 тА║ Company tests @Sca85247d тА║ Change email registered for company @Tc16024bb @regression 
+
+    TimeoutError: locator.click: Timeout 10000ms exceeded.
+    Call log:
+    [2m  - waiting for locator('td[data-testid="data-name"]').and(locator('[title="CQ8TJ9"]')).or(locator('td[data-testid="data-name"]').filter({ hasText: /^\s*CQ8TJ9\s*$/ })).first()[22m
+
+
+       at pages\base.page.ts:398
+
+      396 |     const byOwnTitle = locator.and(this.page.locator(`[title="${text}"]`));
+      397 |     const byText     = locator.filter({ hasText: new RegExp(`^\\s*${text}\\s*$`) });
+    > 398 |     await byOwnTitle.or(byText).first().click();
+          |                                         ^
+      399 |   }
+      400 |
+      401 |   /**
+        at CreateCompanyPage.findAndClickInList (C:\git\playwright-colorjob\pages\base.page.ts:398:41)
+        at CreateCompanyPage.findCompany (C:\git\playwright-colorjob\pages\company\create-company.page.ts:252:16)
+        at C:\git\playwright-colorjob\test\Company_tests\workWithCompany.test.ts:56:5
+
+    attachment #1: screenshot (image/png) тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+    test-results\Company_tests-workWithComp-8db3b-ompany-Tc16024bb-regression-sequential\test-failed-1.png
+    тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+
+    attachment #2: video (video/webm) тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+    test-results\Company_tests-workWithComp-8db3b-ompany-Tc16024bb-regression-sequential\video.webm
+    тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+
+    Error Context: test-results\Company_tests-workWithComp-8db3b-ompany-Tc16024bb-regression-sequential\error-context.md
+
+  4) [sequential] тА║ test\Company_tests\workWithCompany.test.ts:60:7 тА║ Company tests @Sca85247d тА║ create new company, create project and invite user, and assigned task to them @regression 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: locator('.notification.success, app-notification .success').first()
+    Expected: visible
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 10000ms[22m
+    [2m  - waiting for locator('.notification.success, app-notification .success').first()[22m
+
+
+       at pages\base.page.ts:90
+
+      88 |    */
+      89 |   async waitForSuccess(): Promise<void> {
+    > 90 |     await expect(this.successNotification.first()).toBeVisible();
+         |                                                    ^
+      91 |     await this.successNotification.first().waitFor({ state: 'hidden' });
+      92 |   }
+      93 |
+        at CreateCompanyPage.waitForSuccess (C:\git\playwright-colorjob\pages\base.page.ts:90:52)
+        at CreateCompanyPage.checkCreationOfNewCompany (C:\git\playwright-colorjob\pages\company\create-company.page.ts:160:16)
+        at C:\git\playwright-colorjob\test\Company_tests\workWithCompany.test.ts:74:25
+
+    attachment #1: screenshot (image/png) тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+    test-results\Company_tests-workWithComp-40dee-ned-task-to-them-regression-sequential\test-failed-1.png
+    тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+
+    attachment #2: video (video/webm) тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+    test-results\Company_tests-workWithComp-40dee-ned-task-to-them-regression-sequential\video.webm
+    тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+
+    Error Context: test-results\Company_tests-workWithComp-40dee-ned-task-to-them-regression-sequential\error-context.md
+
+  5) [sequential] тА║ test\Company_tests\workWithCompany.test.ts:115:7 тА║ Company tests @Sca85247d тА║ Search the company @Tabd69413 @regression 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: locator('td[data-testid="data-name"]').filter({ hasText: /^\s*Dyp-Nc\s*$/i }).first()
+    Expected: visible
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 10000ms[22m
+    [2m  - waiting for locator('td[data-testid="data-name"]').filter({ hasText: /^\s*Dyp-Nc\s*$/i }).first()[22m
+
+
+       at pages\company\create-company.page.ts:440
+
+      438 |     await this.page.waitForLoadState('networkidle');
+      439 |     const row = this.tableNameCells.filter({ hasText: new RegExp(`^\\s*${name}\\s*$`, 'i') }).first();
+    > 440 |     await expect(row).toBeVisible();
+          |                       ^
+      441 |     const text = (await row.innerText()).trim();
+      442 |     return { text };
+      443 |   }
+        at CreateCompanyPage.searchCompany (C:\git\playwright-colorjob\pages\company\create-company.page.ts:440:23)
+        at C:\git\playwright-colorjob\test\Company_tests\workWithCompany.test.ts:119:22
+
+    attachment #1: screenshot (image/png) тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+    test-results\Company_tests-workWithComp-86e0a-ompany-Tabd69413-regression-sequential\test-failed-1.png
+    тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+
+    attachment #2: video (video/webm) тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+    test-results\Company_tests-workWithComp-86e0a-ompany-Tabd69413-regression-sequential\video.webm
+    тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+
+    Error Context: test-results\Company_tests-workWithComp-86e0a-ompany-Tabd69413-regression-sequential\error-context.md
+
+  6) [sequential] тА║ test\Company_tests\workWithCompany.test.ts:127:7 тА║ Company tests @Sca85247d тА║ SA Cancel Multi-Select Deletion and Clear Checkboxes @T1fe7d83b @regression 
+
+    Error: Items not found in table: sPMKYB, _wELOK
+
+       at pages\components\table.component.ts:313
+
+      311 |     }
+      312 |     if (remaining.length > 0) {
+    > 313 |       throw new Error(`Items not found in table: ${remaining.join(', ')}`);
+          |             ^
+      314 |     }
+      315 |   }
+      316 |
+        at TableComponent.selectItemsFromList (C:\git\playwright-colorjob\pages\components\table.component.ts:313:13)
+        at TableComponent.checkElFromArrayInListNewTable (C:\git\playwright-colorjob\pages\components\table.component.ts:382:5)
+        at C:\git\playwright-colorjob\test\Company_tests\workWithCompany.test.ts:130:5
+
+    attachment #1: screenshot (image/png) тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+    test-results\Company_tests-workWithComp-022f6-kboxes-T1fe7d83b-regression-sequential\test-failed-1.png
+    тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+
+    attachment #2: video (video/webm) тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+    test-results\Company_tests-workWithComp-022f6-kboxes-T1fe7d83b-regression-sequential\video.webm
+    тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+
+    Error Context: test-results\Company_tests-workWithComp-022f6-kboxes-T1fe7d83b-regression-sequential\error-context.md
+
+  7) [sequential] тА║ test\Company_tests\workWithCompany.test.ts:138:7 тА║ Company tests @Sca85247d тА║ Select a few companies from list and delete them @T6f134c79 @regression 
+
+    Error: Items not found in table: QshEMp, JC_xCr
+
+       at pages\components\table.component.ts:313
+
+      311 |     }
+      312 |     if (remaining.length > 0) {
+    > 313 |       throw new Error(`Items not found in table: ${remaining.join(', ')}`);
+          |             ^
+      314 |     }
+      315 |   }
+      316 |
+        at TableComponent.selectItemsFromList (C:\git\playwright-colorjob\pages\components\table.component.ts:313:13)
+        at TableComponent.checkElFromArrayInListNewTable (C:\git\playwright-colorjob\pages\components\table.component.ts:382:5)
+        at C:\git\playwright-colorjob\test\Company_tests\workWithCompany.test.ts:141:5
+
+    attachment #1: screenshot (image/png) тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+    test-results\Company_tests-workWithComp-569f2-e-them-T6f134c79-regression-sequential\test-failed-1.png
+    тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+
+    attachment #2: video (video/webm) тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+    test-results\Company_tests-workWithComp-569f2-e-them-T6f134c79-regression-sequential\video.webm
+    тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+
+    Error Context: test-results\Company_tests-workWithComp-569f2-e-them-T6f134c79-regression-sequential\error-context.md
+
+  7 failed
+    [sequential] тА║ test\Company_tests\workWithCompany.test.ts:27:7 тА║ Company tests @Sca85247d тА║ Create Team company and verify number of invites @T4b889327 @regression 
+    [sequential] тА║ test\Company_tests\workWithCompany.test.ts:48:7 тА║ Company tests @Sca85247d тА║ Change company type @T92e9baee 
+    [sequential] тА║ test\Company_tests\workWithCompany.test.ts:54:7 тА║ Company tests @Sca85247d тА║ Change email registered for company @Tc16024bb @regression 
+    [sequential] тА║ test\Company_tests\workWithCompany.test.ts:60:7 тА║ Company tests @Sca85247d тА║ create new company, create project and invite user, and assigned task to them @regression 
+    [sequential] тА║ test\Company_tests\workWithCompany.test.ts:115:7 тА║ Company tests @Sca85247d тА║ Search the company @Tabd69413 @regression 
+    [sequential] тА║ test\Company_tests\workWithCompany.test.ts:127:7 тА║ Company tests @Sca85247d тА║ SA Cancel Multi-Select Deletion and Clear Checkboxes @T1fe7d83b @regression 
+    [sequential] тА║ test\Company_tests\workWithCompany.test.ts:138:7 тА║ Company tests @Sca85247d тА║ Select a few companies from list and delete them @T6f134c79 @regression 
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report colorjob\report[39m
+[36m[39m

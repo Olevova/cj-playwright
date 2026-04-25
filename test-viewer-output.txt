@@ -1,0 +1,241 @@
+
+[globalSetup] Creating auth storage states...
+[globalSetup] Done.
+
+
+Running 8 tests using 1 worker
+
+[1A[2K[1/8] [sequential] тА║ test\Color_board\ViewerColorBoard.test.ts:19:7 тА║ Color Board, @S38b4b39a тА║ Super Admin Create a fully completed Color Board
+[1A[2K  1) [sequential] тА║ test\Color_board\ViewerColorBoard.test.ts:19:7 тА║ Color Board, @S38b4b39a тА║ Super Admin Create a fully completed Color Board 
+
+    TimeoutError: locator.click: Timeout 10000ms exceeded.
+    Call log:
+    [2m  - waiting for locator('.nav-list__icon.color-boards-icon').or(getByTestId('color-board-icon')).first()[22m
+
+
+       at pages\color-board\color-board.page.ts:51
+
+      49 |       await this.findAndClickPaginatedItem(nameCell, company);
+      50 |     }
+    > 51 |     await this.colorBoardIcon.click();
+         |                               ^
+      52 |     await this.page.waitForURL(/color-board/i);
+      53 |   }
+      54 |
+        at ColorBoardPage.goToColorBoard (C:\git\playwright-colorjob\pages\color-board\color-board.page.ts:51:31)
+        at ColorBoardPage.goToCreateColorBoardForm (C:\git\playwright-colorjob\pages\color-board\color-board.page.ts:63:16)
+        at C:\git\playwright-colorjob\test\Color_board\ViewerColorBoard.test.ts:22:22
+
+    attachment #1: screenshot (image/png) тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+    test-results\Color_board-ViewerColorBoa-50da5-fully-completed-Color-Board-sequential\test-failed-1.png
+    тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+
+    attachment #2: video (video/webm) тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+    test-results\Color_board-ViewerColorBoa-50da5-fully-completed-Color-Board-sequential\video.webm
+    тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+
+    Error Context: test-results\Color_board-ViewerColorBoa-50da5-fully-completed-Color-Board-sequential\error-context.md
+
+
+[1A[2K[2/8] [sequential] тА║ test\Color_board\ViewerColorBoard.test.ts:37:7 тА║ Color Board, @S38b4b39a тА║ Viewer has access the "Settings" tab on the board @T55b32213
+[1A[2K  2) [sequential] тА║ test\Color_board\ViewerColorBoard.test.ts:37:7 тА║ Color Board, @S38b4b39a тА║ Viewer has access the "Settings" tab on the board @T55b32213 
+
+    TimeoutError: locator.click: Timeout 10000ms exceeded.
+    Call log:
+    [2m  - waiting for locator('li.board-name .ellipsis-text').filter({ hasText: /^\s*NoteColorBoard\s*$/ }).first()[22m
+
+
+       at pages\base.page.ts:395
+
+      393 |   async findAndClickInList(text: string, locatorOrCss: Locator | string): Promise<void> {
+      394 |     const locator = typeof locatorOrCss === 'string' ? this.page.locator(locatorOrCss) : locatorOrCss;
+    > 395 |     await locator.filter({ hasText: new RegExp(`^\\s*${text}\\s*$`) }).first().click();
+          |                                                                                ^
+      396 |   }
+      397 |
+      398 |   /**
+        at ColorBoardPage.findAndClickInList (C:\git\playwright-colorjob\pages\base.page.ts:395:80)
+        at ColorBoardPage.goToExistColorBoard (C:\git\playwright-colorjob\pages\color-board\color-board.page.ts:201:16)
+        at C:\git\playwright-colorjob\test\Color_board\ViewerColorBoard.test.ts:41:22
+
+    attachment #1: screenshot (image/png) тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+    test-results\Color_board-ViewerColorBoa-4ead4--tab-on-the-board-T55b32213-sequential\test-failed-1.png
+    тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+
+    attachment #2: video (video/webm) тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+    test-results\Color_board-ViewerColorBoa-4ead4--tab-on-the-board-T55b32213-sequential\video.webm
+    тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+
+    Error Context: test-results\Color_board-ViewerColorBoa-4ead4--tab-on-the-board-T55b32213-sequential\error-context.md
+
+
+[1A[2K[3/8] [sequential] тА║ test\Color_board\ViewerColorBoard.test.ts:49:7 тА║ Color Board, @S38b4b39a тА║ Viewer cannot access the "Users" tabs on the board @T31bbb018
+[1A[2K  3) [sequential] тА║ test\Color_board\ViewerColorBoard.test.ts:49:7 тА║ Color Board, @S38b4b39a тА║ Viewer cannot access the "Users" tabs on the board @T31bbb018 
+
+    TimeoutError: locator.click: Timeout 10000ms exceeded.
+    Call log:
+    [2m  - waiting for locator('li.board-name .ellipsis-text').filter({ hasText: /^\s*NoteColorBoard\s*$/ }).first()[22m
+
+
+       at pages\base.page.ts:395
+
+      393 |   async findAndClickInList(text: string, locatorOrCss: Locator | string): Promise<void> {
+      394 |     const locator = typeof locatorOrCss === 'string' ? this.page.locator(locatorOrCss) : locatorOrCss;
+    > 395 |     await locator.filter({ hasText: new RegExp(`^\\s*${text}\\s*$`) }).first().click();
+          |                                                                                ^
+      396 |   }
+      397 |
+      398 |   /**
+        at ColorBoardPage.findAndClickInList (C:\git\playwright-colorjob\pages\base.page.ts:395:80)
+        at ColorBoardPage.goToExistColorBoard (C:\git\playwright-colorjob\pages\color-board\color-board.page.ts:201:16)
+        at C:\git\playwright-colorjob\test\Color_board\ViewerColorBoard.test.ts:53:22
+
+    attachment #1: screenshot (image/png) тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+    test-results\Color_board-ViewerColorBoa-639c1-tabs-on-the-board-T31bbb018-sequential\test-failed-1.png
+    тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+
+    attachment #2: video (video/webm) тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+    test-results\Color_board-ViewerColorBoa-639c1-tabs-on-the-board-T31bbb018-sequential\video.webm
+    тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+
+    Error Context: test-results\Color_board-ViewerColorBoa-639c1-tabs-on-the-board-T31bbb018-sequential\error-context.md
+
+
+[1A[2K[4/8] [sequential] тА║ test\Color_board\ViewerColorBoard.test.ts:58:7 тА║ Color Board, @S38b4b39a тА║ Viewer Has View-Only Mode on the Board @T1670f05f
+[1A[2K  4) [sequential] тА║ test\Color_board\ViewerColorBoard.test.ts:58:7 тА║ Color Board, @S38b4b39a тА║ Viewer Has View-Only Mode on the Board @T1670f05f 
+
+    TimeoutError: locator.click: Timeout 10000ms exceeded.
+    Call log:
+    [2m  - waiting for locator('li.board-name .ellipsis-text').filter({ hasText: /^\s*NoteColorBoard\s*$/ }).first()[22m
+
+
+       at pages\base.page.ts:395
+
+      393 |   async findAndClickInList(text: string, locatorOrCss: Locator | string): Promise<void> {
+      394 |     const locator = typeof locatorOrCss === 'string' ? this.page.locator(locatorOrCss) : locatorOrCss;
+    > 395 |     const byTitle = locator.filter({ has: this.page.locator(`[title="${text}"]`) });
+          |                                                                                ^
+      396 |     const byText  = locator.filter({ hasText: new RegExp(`^\\s*${text}\\s*$`) });
+      397 |     await byTitle.or(byText).first().click();
+      398 |   }
+        at ColorBoardPage.findAndClickInList (C:\git\playwright-colorjob\pages\base.page.ts:395:80)
+        at ColorBoardPage.goToExistColorBoard (C:\git\playwright-colorjob\pages\color-board\color-board.page.ts:201:16)
+        at C:\git\playwright-colorjob\test\Color_board\ViewerColorBoard.test.ts:62:22
+
+    attachment #1: screenshot (image/png) тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+    test-results\Color_board-ViewerColorBoa-8a3af-Mode-on-the-Board-T1670f05f-sequential\test-failed-1.png
+    тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+
+    attachment #2: video (video/webm) тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+    test-results\Color_board-ViewerColorBoa-8a3af-Mode-on-the-Board-T1670f05f-sequential\video.webm
+    тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+
+    Error Context: test-results\Color_board-ViewerColorBoa-8a3af-Mode-on-the-Board-T1670f05f-sequential\error-context.md
+
+
+[1A[2K[5/8] [sequential] тА║ test\Color_board\ViewerColorBoard.test.ts:71:7 тА║ Color Board, @S38b4b39a тА║ Viewer cannot perform Rearranging actions on the board @T58c52cd1
+[1A[2K  5) [sequential] тА║ test\Color_board\ViewerColorBoard.test.ts:71:7 тА║ Color Board, @S38b4b39a тА║ Viewer cannot perform Rearranging actions on the board @T58c52cd1 
+
+    TimeoutError: locator.click: Timeout 10000ms exceeded.
+    Call log:
+    [2m  - waiting for locator('li.board-name .ellipsis-text').filter({ hasText: /^\s*NoteColorBoard\s*$/ }).first()[22m
+
+
+       at pages\base.page.ts:395
+
+      393 |   async findAndClickInList(text: string, locatorOrCss: Locator | string): Promise<void> {
+      394 |     const locator = typeof locatorOrCss === 'string' ? this.page.locator(locatorOrCss) : locatorOrCss;
+    > 395 |     const byTitle = locator.filter({ has: this.page.locator(`[title="${text}"]`) });
+          |                                                                                ^
+      396 |     const byText  = locator.filter({ hasText: new RegExp(`^\\s*${text}\\s*$`) });
+      397 |     await byTitle.or(byText).first().click();
+      398 |   }
+        at ColorBoardPage.findAndClickInList (C:\git\playwright-colorjob\pages\base.page.ts:395:80)
+        at ColorBoardPage.goToExistColorBoard (C:\git\playwright-colorjob\pages\color-board\color-board.page.ts:201:16)
+        at C:\git\playwright-colorjob\test\Color_board\ViewerColorBoard.test.ts:75:22
+
+    attachment #1: screenshot (image/png) тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+    test-results\Color_board-ViewerColorBoa-34d99-ions-on-the-board-T58c52cd1-sequential\test-failed-1.png
+    тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+
+    attachment #2: video (video/webm) тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+    test-results\Color_board-ViewerColorBoa-34d99-ions-on-the-board-T58c52cd1-sequential\video.webm
+    тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+
+    Error Context: test-results\Color_board-ViewerColorBoa-34d99-ions-on-the-board-T58c52cd1-sequential\error-context.md
+
+
+[1A[2K[6/8] [sequential] тА║ test\Color_board\ViewerColorBoard.test.ts:84:7 тА║ Color Board, @S38b4b39a тА║ Viewer Can Open a Note in View-Only Mode @T2088d7ab
+[1A[2K  6) [sequential] тА║ test\Color_board\ViewerColorBoard.test.ts:84:7 тА║ Color Board, @S38b4b39a тА║ Viewer Can Open a Note in View-Only Mode @T2088d7ab 
+
+    TimeoutError: locator.click: Timeout 10000ms exceeded.
+    Call log:
+    [2m  - waiting for locator('li.board-name .ellipsis-text').filter({ hasText: /^\s*NoteColorBoard\s*$/ }).first()[22m
+
+
+       at pages\base.page.ts:395
+
+      393 |   async findAndClickInList(text: string, locatorOrCss: Locator | string): Promise<void> {
+      394 |     const locator = typeof locatorOrCss === 'string' ? this.page.locator(locatorOrCss) : locatorOrCss;
+    > 395 |     const byTitle = locator.filter({ has: this.page.locator(`[title="${text}"]`) });
+          |                                                                                ^
+      396 |     const byText  = locator.filter({ hasText: new RegExp(`^\\s*${text}\\s*$`) });
+      397 |     await byTitle.or(byText).first().click();
+      398 |   }
+        at ColorBoardPage.findAndClickInList (C:\git\playwright-colorjob\pages\base.page.ts:395:80)
+        at ColorBoardPage.goToExistColorBoard (C:\git\playwright-colorjob\pages\color-board\color-board.page.ts:201:16)
+        at C:\git\playwright-colorjob\test\Color_board\ViewerColorBoard.test.ts:88:22
+
+    attachment #1: screenshot (image/png) тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+    test-results\Color_board-ViewerColorBoa-72ebd-in-View-Only-Mode-T2088d7ab-sequential\test-failed-1.png
+    тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+
+    attachment #2: video (video/webm) тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+    test-results\Color_board-ViewerColorBoa-72ebd-in-View-Only-Mode-T2088d7ab-sequential\video.webm
+    тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+
+    Error Context: test-results\Color_board-ViewerColorBoa-72ebd-in-View-Only-Mode-T2088d7ab-sequential\error-context.md
+
+
+[1A[2K[7/8] [sequential] тА║ test\Color_board\ViewerColorBoard.test.ts:99:7 тА║ Color Board, @S38b4b39a тА║ Viewer. List of Color Boards. Navigation and "See All Color Boards" Button @T8e78dad7
+[1A[2K[8/8] [sequential] тА║ test\Color_board\ViewerColorBoard.test.ts:112:7 тА║ Color Board, @S38b4b39a тА║ Admin Can Delete a Board from Settings
+[1A[2K  7) [sequential] тА║ test\Color_board\ViewerColorBoard.test.ts:112:7 тА║ Color Board, @S38b4b39a тА║ Admin Can Delete a Board from Settings 
+
+    TimeoutError: locator.click: Timeout 10000ms exceeded.
+    Call log:
+    [2m  - waiting for locator('li.board-name .ellipsis-text').filter({ hasText: /^\s*NoteColorBoard\s*$/ }).first()[22m
+
+
+       at pages\base.page.ts:395
+
+      393 |   async findAndClickInList(text: string, locatorOrCss: Locator | string): Promise<void> {
+      394 |     const locator = typeof locatorOrCss === 'string' ? this.page.locator(locatorOrCss) : locatorOrCss;
+    > 395 |     const byTitle = locator.filter({ has: this.page.locator(`[title="${text}"]`) });
+          |                                                                                ^
+      396 |     const byText  = locator.filter({ hasText: new RegExp(`^\\s*${text}\\s*$`) });
+      397 |     await byTitle.or(byText).first().click();
+      398 |   }
+        at ColorBoardPage.findAndClickInList (C:\git\playwright-colorjob\pages\base.page.ts:395:80)
+        at ColorBoardPage.deleteColorBoard (C:\git\playwright-colorjob\pages\color-board\color-board.page.ts:210:18)
+        at C:\git\playwright-colorjob\test\Color_board\ViewerColorBoard.test.ts:116:22
+
+    attachment #1: screenshot (image/png) тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+    test-results\Color_board-ViewerColorBoa-836d2-elete-a-Board-from-Settings-sequential\test-failed-1.png
+    тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+
+    attachment #2: video (video/webm) тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+    test-results\Color_board-ViewerColorBoa-836d2-elete-a-Board-from-Settings-sequential\video.webm
+    тФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФАтФА
+
+    Error Context: test-results\Color_board-ViewerColorBoa-836d2-elete-a-Board-from-Settings-sequential\error-context.md
+
+
+[1A[2K  7 failed
+    [sequential] тА║ test\Color_board\ViewerColorBoard.test.ts:19:7 тА║ Color Board, @S38b4b39a тА║ Super Admin Create a fully completed Color Board 
+    [sequential] тА║ test\Color_board\ViewerColorBoard.test.ts:37:7 тА║ Color Board, @S38b4b39a тА║ Viewer has access the "Settings" tab on the board @T55b32213 
+    [sequential] тА║ test\Color_board\ViewerColorBoard.test.ts:49:7 тА║ Color Board, @S38b4b39a тА║ Viewer cannot access the "Users" tabs on the board @T31bbb018 
+    [sequential] тА║ test\Color_board\ViewerColorBoard.test.ts:58:7 тА║ Color Board, @S38b4b39a тА║ Viewer Has View-Only Mode on the Board @T1670f05f 
+    [sequential] тА║ test\Color_board\ViewerColorBoard.test.ts:71:7 тА║ Color Board, @S38b4b39a тА║ Viewer cannot perform Rearranging actions on the board @T58c52cd1 
+    [sequential] тА║ test\Color_board\ViewerColorBoard.test.ts:84:7 тА║ Color Board, @S38b4b39a тА║ Viewer Can Open a Note in View-Only Mode @T2088d7ab 
+    [sequential] тА║ test\Color_board\ViewerColorBoard.test.ts:112:7 тА║ Color Board, @S38b4b39a тА║ Admin Can Delete a Board from Settings 
+  1 passed (2.4m)

@@ -1,0 +1,5 @@
+.env
+auth-storage/*.json
+dist/
+colorjob/videos/
+node_modules/

@@ -1,0 +1,39 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tsc:*)",
+      "Bash(git stash:*)",
+      "Read(//c/git/selenium-cj/src/classes/colorBoard//**)",
+      "Read(//c/git/selenium-cj/src/classes/**)",
+      "Bash(findstr /rn \"goToView\" test\\\\\\\\*.ts test\\\\\\\\*\\\\\\\\*.ts)",
+      "Bash(npx playwright:*)",
+      "Bash(sed -n '1560,1590p' C:/git/selenium-cj/src/classes/base.js)",
+      "Bash(sed -n '2235,2260p' C:/git/selenium-cj/src/classes/base.js)",
+      "Bash(sed -n '2660,2690p' C:/git/selenium-cj/src/classes/base.js)",
+      "Bash(cp C:/git/selenium-cj/src/utils/files/JavaScript.png C:/git/playwright-colorjob/utils/files/)",
+      "Bash(cp C:/git/selenium-cj/src/utils/files/doc.pdf C:/git/playwright-colorjob/utils/files/)",
+      "Bash(npx mocha:*)",
+      "Bash(cat \"C:/git/playwright-colorjob/test/Area_design_settings/\"*.ts)",
+      "Bash(grep -n \"tradeUsersNumberAllowed\\\\|companyFormTradeText\\\\|companyTradesUsersLimitError\\\\|companyIdItem\\\\|companyStateItem\\\\|baselocatorFilterCompanyType\\\\|companyMaxNumberProjects\\\\|baseModalNarrow\\\\|checkDeleteItem\\\\|companyPlan\" C:/git/selenium-cj/src/utils/locators/*.js)",
+      "Bash(grep -n \"baselocatorSelectCancelBtn\\\\|baseMenuSelect\\\\|cancel-select\" C:/git/selenium-cj/src/utils/locators/*.js C:/git/selenium-cj/src/classes/ -r)",
+      "Bash(grep -A10 \"at C:\\\\\\\\\\\\\\\\git\")",
+      "Bash(grep -B2 \"at pages\\\\\\\\\")",
+      "Bash(grep -n \"currentUrl\\\\$\\\\|currentUrl \" C:/git/colorjob-ui/src/app/components/admin/components/sidebar/sidebar.component.ts)",
+      "Bash(npx ts-node *)",
+      "Bash(xargs grep *)",
+      "Bash(cat .mocharc.cjs)",
+      "Bash(cat .mocharc.js)",
+      "Bash(cat .mocharc.yml)",
+      "Bash(sed -n '355,380p' C:/git/playwright-colorjob/pages/user/invite-user.page.ts)",
+      "Bash(sed -n '120,165p' C:/git/playwright-colorjob/pages/user/invite-user.page.ts)",
+      "Bash(npm test *)",
+      "Bash(sed -n '155,220p' C:/git/selenium-cj/src/classes/view/unit/createUnit.js)",
+      "Bash(sed -n '389,480p' C:/git/selenium-cj/src/classes/view/unit/createUnit.js)",
+      "Bash(sed -n '70,160p' C:/git/selenium-cj/src/classes/view/floor/createFloor.js)",
+      "Bash(sed -n '213,300p' C:/git/selenium-cj/src/classes/view/floor/createFloor.js)",
+      "Bash(zip doc.zip test.txt)",
+      "Bash(powershell -Command \"Compress-Archive -Path 'doc.pdf' -DestinationPath 'doc.zip' -Force\")",
+      "Bash(node -e \"const fs=require\\('fs'\\); const files=['sa','ca','pm','member','viewer']; files.forEach\\(f => { const p='auth-storage/'+f+'.json'; const age=Math.round\\(\\(Date.now\\(\\)-fs.statSync\\(p\\).mtimeMs\\)/1000/60/60\\); console.log\\(f+'.json: '+age+' hours old'\\); }\\);\")"
+    ]
+  }
+}
